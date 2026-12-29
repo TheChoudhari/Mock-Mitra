@@ -5,7 +5,9 @@
 ![Backend](https://img.shields.io/badge/Spring_Boot-3.4.5-6DB33F?style=for-the-badge&logo=springboot)
 ![Java](https://img.shields.io/badge/Java-21-ED8B00?style=for-the-badge&logo=openjdk)
 ![Frontend](https://img.shields.io/badge/React-18_+_Vite_6-61DAFB?style=for-the-badge&logo=react)
+![Deployment](https://img.shields.io/badge/Render_+_Vercel-Live-0F172A?style=for-the-badge)
 
+- **Live App:** https://mock-mitra-ruddy.vercel.app
 - **GitHub Repository:** https://github.com/TheChoudhari/Mock-Mitra
 
 ![Mock Mitra Hero](docs/assets/screenshots/hero_landing.png)
